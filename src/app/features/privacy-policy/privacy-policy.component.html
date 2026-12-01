@@ -1,21 +1,33 @@
-<article class="policy-card">
-  <h1>{{ 'app.privacyPolicy.title' | translate }}</h1>
-  <p class="policy-updated">
-    {{ 'app.privacyPolicy.lastUpdated' | translate }}: {{ lastUpdated }}
-  </p>
+<ng-template #policyText let-t>
+  @if (t.labeled) {
+    <strong>{{ t.key + '.label' | translate }}</strong> {{ t.key + '.text' | translate }}
+  } @else {
+    {{ t.key | translate }}
+  }
+</ng-template>
 
-  @for (section of sections$ | async; track section.title) {
+<article class="policy-card">
+  <h1>{{ prefix + 'title' | translate }}</h1>
+  <p class="policy-updated">{{ prefix + 'lastUpdated' | translate }}: {{ lastUpdated }}</p>
+
+  @for (section of sections; track section.key) {
     <section class="policy-section">
-      <h2>{{ section.title }}</h2>
+      <h2>{{ prefix + section.key + '.title' | translate }}</h2>
       @for (block of section.blocks; track $index) {
-        @switch (block.type) {
-          @case ('p') {
-            <p [innerHTML]="block.html"></p>
+        @switch (block.kind) {
+          @case ('paragraph') {
+            <p><ng-container *ngTemplateOutlet="policyText; context: { $implicit: block.text }" /></p>
+          }
+          @case ('linkParagraph') {
+            <p>
+              {{ block.key + '.before' | translate }}
+              <a [href]="block.url" target="_blank" rel="noopener">{{ block.key + '.link' | translate }}</a>{{ block.key + '.after' | translate }}
+            </p>
           }
           @case ('list') {
             <ul>
-              @for (item of block.items; track $index) {
-                <li [innerHTML]="item"></li>
+              @for (item of block.items; track item.key) {
+                <li><ng-container *ngTemplateOutlet="policyText; context: { $implicit: item }" /></li>
               }
             </ul>
           }
@@ -24,16 +36,22 @@
               <table class="policy-table">
                 <thead>
                   <tr>
-                    @for (header of block.headers; track $index) {
-                      <th>{{ header }}</th>
+                    @for (header of block.headers; track header) {
+                      <th>{{ header | translate }}</th>
                     }
                   </tr>
                 </thead>
                 <tbody>
                   @for (row of block.rows; track $index) {
                     <tr>
-                      @for (cell of row; track $index) {
-                        <td [innerHTML]="cell"></td>
+                      @for (cell of row; track cell.key) {
+                        <td>
+                          @if (cell.url) {
+                            <a [href]="cell.url" target="_blank" rel="noopener">{{ cell.key | translate }}</a>
+                          } @else {
+                            {{ cell.key | translate }}
+                          }
+                        </td>
                       }
                     </tr>
                   }

@@ -193,227 +193,160 @@
     "privacyPolicy": {
       "title": "Privacy Policy — Pídelo Ya!",
       "lastUpdated": "Last updated",
-      "sections": [
-        {
-          "title": "1. Introduction",
-          "blocks": [
-            {
-              "type": "p",
-              "html": "Pídelo Ya! is a digital catalog that lets customers registered by their sales advisor or sales director browse products, build a cart, and place orders. The App is operated by <strong>Camilo Pacheco</strong>."
-            },
-            {
-              "type": "p",
-              "html": "This Privacy Policy explains what personal data we collect, how we use it, and what rights you have. By using the App you accept the practices described here."
-            }
-          ]
+      "introduction": {
+        "title": "1. Introduction",
+        "p1": "Pídelo Ya! is a digital catalog that lets customers registered by their sales advisor or sales director browse products, build a cart, and place orders. The App is operated by Camilo Pacheco.",
+        "p2": "This Privacy Policy explains what personal data we collect, how we use it, and what rights you have. By using the App you accept the practices described here."
+      },
+      "dataCollected": {
+        "title": "2. Information we collect",
+        "intro": "We only collect the data needed to manage your account and your orders. We do not collect location, contacts, or usage data for advertising purposes.",
+        "table": {
+          "category": "Category",
+          "data": "Data",
+          "source": "Source",
+          "account": {
+            "category": "Account",
+            "data": "Email address, password (encrypted and managed by Firebase Authentication), user identifier",
+            "source": "Created by your advisor or director; you activate it"
+          },
+          "profile": {
+            "category": "Profile",
+            "data": "First name, last name, ID document number, profile photo (optional), verification status",
+            "source": "You or your advisor"
+          },
+          "cart": {
+            "category": "Cart",
+            "data": "Products added and quantities",
+            "source": "Your use of the App"
+          },
+          "orders": {
+            "category": "Orders",
+            "data": "Products, quantities, total, applied discount, status and date of the order, together with your profile data",
+            "source": "Your use of the App"
+          },
+          "device": {
+            "category": "On-device data",
+            "data": "Local copy of the cart, orders, profile, and App preferences",
+            "source": "Local storage (Hive)"
+          }
         },
-        {
-          "title": "2. Information we collect",
-          "blocks": [
-            {
-              "type": "p",
-              "html": "We only collect the data needed to manage your account and your orders. We do not collect location, contacts, or usage data for advertising purposes."
-            },
-            {
-              "type": "table",
-              "headers": [
-                "Category",
-                "Data",
-                "Source"
-              ],
-              "rows": [
-                [
-                  "Account",
-                  "Email address, password (encrypted and managed by Firebase Authentication), user identifier",
-                  "Created by your advisor or director; you activate it"
-                ],
-                [
-                  "Profile",
-                  "First name, last name, ID document number, profile photo (optional), verification status",
-                  "You or your advisor"
-                ],
-                [
-                  "Cart",
-                  "Products added and quantities",
-                  "Your use of the App"
-                ],
-                [
-                  "Orders",
-                  "Products, quantities, total, applied discount, status and date of the order, together with your profile data",
-                  "Your use of the App"
-                ],
-                [
-                  "On-device data",
-                  "Local copy of the cart, orders, profile, and App preferences",
-                  "Local storage (Hive)"
-                ]
-              ]
-            },
-            {
-              "type": "p",
-              "html": "<strong>Device permissions.</strong> The App requests access to the <strong>camera</strong> and the <strong>photo gallery</strong> only when you choose to take or select a profile photo. We do not access other images or upload them without your action."
-            }
-          ]
-        },
-        {
-          "title": "3. How we use the information",
-          "blocks": [
-            {
-              "type": "p",
-              "html": "We use your data only to provide the App's service:"
-            },
-            {
-              "type": "list",
-              "items": [
-                "Authenticate you and sign you in, including password reset and email sign-in links.",
-                "Verify your identity before allowing you to place orders.",
-                "Save your cart and process, display, and track your orders.",
-                "Allow your advisor or director to manage and deliver your orders.",
-                "Display your profile and photo within the App.",
-                "Keep the App secure and prevent misuse."
-              ]
-            },
-            {
-              "type": "p",
-              "html": "We do not sell your data or use it for advertising."
-            }
-          ]
-        },
-        {
-          "title": "4. Third-party services",
-          "blocks": [
-            {
-              "type": "p",
-              "html": "The App uses Google Firebase services to store and process data. Google acts as a service provider and handles the data according to its own policies."
-            },
-            {
-              "type": "table",
-              "headers": [
-                "Service",
-                "What it is used for"
-              ],
-              "rows": [
-                [
-                  "<a href=\"https://firebase.google.com/support/privacy\" target=\"_blank\" rel=\"noopener\">Firebase Authentication</a>",
-                  "Sign-in with email and password or email link"
-                ],
-                [
-                  "<a href=\"https://firebase.google.com/support/privacy\" target=\"_blank\" rel=\"noopener\">Cloud Firestore</a>",
-                  "Profile, cart, orders, and catalog"
-                ],
-                [
-                  "<a href=\"https://firebase.google.com/support/privacy\" target=\"_blank\" rel=\"noopener\">Cloud Storage for Firebase</a>",
-                  "Profile photo"
-                ]
-              ]
-            },
-            {
-              "type": "p",
-              "html": "See the <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Google Privacy Policy</a>. The App does not include any analytics, advertising, or tracking SDKs."
-            }
-          ]
-        },
-        {
-          "title": "5. Who we share your information with",
-          "blocks": [
-            {
-              "type": "p",
-              "html": "We only share your data in these cases:"
-            },
-            {
-              "type": "list",
-              "items": [
-                "<strong>Your sales advisor or director</strong>, who manages your account, verifies your profile, and receives your orders to manage and deliver them.",
-                "<strong>Service providers</strong> (Google Firebase) that host the data on our behalf.",
-                "<strong>Authorities</strong>, when required by law or to protect our rights, your safety, or the safety of others."
-              ]
-            },
-            {
-              "type": "p",
-              "html": "We do not sell, rent, or transfer your personal data to third parties for commercial purposes."
-            }
-          ]
-        },
-        {
-          "title": "6. Data retention and deletion",
-          "blocks": [
-            {
-              "type": "p",
-              "html": "We keep your data while your account is active. Order history may be kept for as long as required by applicable legal, accounting, or tax obligations."
-            },
-            {
-              "type": "p",
-              "html": "<strong>Deleting your account.</strong> You can request deletion of your account and personal data by writing to <strong>camilopacheco2@outlook.com</strong> from the email associated with your account. We will delete your profile, photo, cart, and credentials within a maximum of <strong>30 days</strong>, except for data we must keep by law."
-            },
-            {
-              "type": "p",
-              "html": "Data stored locally on your device is deleted when you uninstall the App."
-            }
-          ]
-        },
-        {
-          "title": "7. Security",
-          "blocks": [
-            {
-              "type": "p",
-              "html": "Data travels encrypted (HTTPS/TLS) between the App and Firebase, and access to it is restricted by security rules and authentication. Passwords are never stored in plain text. No system is completely secure, but we apply reasonable measures to protect your information."
-            }
-          ]
-        },
-        {
-          "title": "8. Your rights",
-          "blocks": [
-            {
-              "type": "p",
-              "html": "Under the applicable data protection law, you can:"
-            },
-            {
-              "type": "list",
-              "items": [
-                "<strong>Access</strong> your data and learn how we use it.",
-                "<strong>Update or correct</strong> your name, last name, document, and photo from the Profile section of the App.",
-                "<strong>Delete</strong> your account and your data (see section 6).",
-                "<strong>Revoke</strong> camera and gallery permissions at any time from your device settings.",
-                "<strong>File a complaint</strong> with the data protection authority in your country."
-              ]
-            },
-            {
-              "type": "p",
-              "html": "To exercise these rights, write to us at <strong>camilopacheco2@outlook.com</strong>. We will respond within a maximum of 15 business days."
-            }
-          ]
-        },
-        {
-          "title": "9. Minors",
-          "blocks": [
-            {
-              "type": "p",
-              "html": "The App is not directed at people under 18 and we do not knowingly collect data from minors. If we find that an account belongs to a minor, we will delete it."
-            }
-          ]
-        },
-        {
-          "title": "10. Changes and contact",
-          "blocks": [
-            {
-              "type": "p",
-              "html": "We may update this policy. We will publish the new version with its update date and, if the changes are significant, we will notify you within the App."
-            },
-            {
-              "type": "p",
-              "html": "If you have questions about this policy or your data, contact us:"
-            },
-            {
-              "type": "list",
-              "items": [
-                "Data controller: <strong>Camilo Andres Pacheco Comas</strong>",
-                "Email: <strong>camilopacheco2@outlook.com</strong>",
-                "Country: <strong>Colombia</strong>"
-              ]
-            }
-          ]
+        "permissions": {
+          "label": "Device permissions.",
+          "text": "The App requests access to the camera and the photo gallery only when you choose to take or select a profile photo. We do not access other images or upload them without your action."
         }
-      ]
+      },
+      "dataUse": {
+        "title": "3. How we use the information",
+        "intro": "We use your data only to provide the App's service:",
+        "items": {
+          "signIn": "Authenticate you and sign you in, including password reset and email sign-in links.",
+          "verify": "Verify your identity before allowing you to place orders.",
+          "cart": "Save your cart and process, display, and track your orders.",
+          "advisor": "Allow your advisor or director to manage and deliver your orders.",
+          "profile": "Display your profile and photo within the App.",
+          "security": "Keep the App secure and prevent misuse."
+        },
+        "noSale": "We do not sell your data or use it for advertising."
+      },
+      "thirdParties": {
+        "title": "4. Third-party services",
+        "intro": "The App uses Google Firebase services to store and process data. Google acts as a service provider and handles the data according to its own policies.",
+        "table": {
+          "service": "Service",
+          "purpose": "What it is used for",
+          "auth": {
+            "name": "Firebase Authentication",
+            "purpose": "Sign-in with email and password or email link"
+          },
+          "firestore": {
+            "name": "Cloud Firestore",
+            "purpose": "Profile, cart, orders, and catalog"
+          },
+          "storage": {
+            "name": "Cloud Storage for Firebase",
+            "purpose": "Profile photo"
+          }
+        },
+        "googlePolicy": {
+          "before": "See the",
+          "link": "Google Privacy Policy",
+          "after": ". The App does not include any analytics, advertising, or tracking SDKs."
+        }
+      },
+      "sharing": {
+        "title": "5. Who we share your information with",
+        "intro": "We only share your data in these cases:",
+        "items": {
+          "advisor": {
+            "label": "Your sales advisor or director",
+            "text": ", who manages your account, verifies your profile, and receives your orders to manage and deliver them."
+          },
+          "providers": {
+            "label": "Service providers",
+            "text": "(Google Firebase) that host the data on our behalf."
+          },
+          "authorities": {
+            "label": "Authorities",
+            "text": ", when required by law or to protect our rights, your safety, or the safety of others."
+          }
+        },
+        "noSale": "We do not sell, rent, or transfer your personal data to third parties for commercial purposes."
+      },
+      "retention": {
+        "title": "6. Data retention and deletion",
+        "p1": "We keep your data while your account is active. Order history may be kept for as long as required by applicable legal, accounting, or tax obligations.",
+        "deleteAccount": {
+          "label": "Deleting your account.",
+          "text": "You can request deletion of your account and personal data by writing to camilopacheco2@outlook.com from the email associated with your account. We will delete your profile, photo, cart, and credentials within a maximum of 30 days, except for data we must keep by law."
+        },
+        "local": "Data stored locally on your device is deleted when you uninstall the App."
+      },
+      "security": {
+        "title": "7. Security",
+        "p1": "Data travels encrypted (HTTPS/TLS) between the App and Firebase, and access to it is restricted by security rules and authentication. Passwords are never stored in plain text. No system is completely secure, but we apply reasonable measures to protect your information."
+      },
+      "rights": {
+        "title": "8. Your rights",
+        "intro": "Under the applicable data protection law, you can:",
+        "items": {
+          "access": {
+            "label": "Access",
+            "text": "your data and learn how we use it."
+          },
+          "update": {
+            "label": "Update or correct",
+            "text": "your name, last name, document, and photo from the Profile section of the App."
+          },
+          "delete": {
+            "label": "Delete",
+            "text": "your account and your data (see section 6)."
+          },
+          "revoke": {
+            "label": "Revoke",
+            "text": "camera and gallery permissions at any time from your device settings."
+          },
+          "complain": {
+            "label": "File a complaint",
+            "text": "with the data protection authority in your country."
+          }
+        },
+        "howTo": "To exercise these rights, write to us at camilopacheco2@outlook.com. We will respond within a maximum of 15 business days."
+      },
+      "minors": {
+        "title": "9. Minors",
+        "p1": "The App is not directed at people under 18 and we do not knowingly collect data from minors. If we find that an account belongs to a minor, we will delete it."
+      },
+      "contact": {
+        "title": "10. Changes and contact",
+        "changes": "We may update this policy. We will publish the new version with its update date and, if the changes are significant, we will notify you within the App.",
+        "questions": "If you have questions about this policy or your data, contact us:",
+        "items": {
+          "controller": "Data controller: Camilo Andres Pacheco Comas",
+          "email": "Email: camilopacheco2@outlook.com",
+          "country": "Country: Colombia"
+        }
+      }
     }
   }
 }
