@@ -1,0 +1,48 @@
+<article class="policy-card">
+  <h1>{{ 'app.privacyPolicy.title' | translate }}</h1>
+  <p class="policy-updated">
+    {{ 'app.privacyPolicy.lastUpdated' | translate }}: {{ lastUpdated }}
+  </p>
+
+  @for (section of sections$ | async; track section.title) {
+    <section class="policy-section">
+      <h2>{{ section.title }}</h2>
+      @for (block of section.blocks; track $index) {
+        @switch (block.type) {
+          @case ('p') {
+            <p [innerHTML]="block.html"></p>
+          }
+          @case ('list') {
+            <ul>
+              @for (item of block.items; track $index) {
+                <li [innerHTML]="item"></li>
+              }
+            </ul>
+          }
+          @case ('table') {
+            <div class="policy-table-wrapper">
+              <table class="policy-table">
+                <thead>
+                  <tr>
+                    @for (header of block.headers; track $index) {
+                      <th>{{ header }}</th>
+                    }
+                  </tr>
+                </thead>
+                <tbody>
+                  @for (row of block.rows; track $index) {
+                    <tr>
+                      @for (cell of row; track $index) {
+                        <td [innerHTML]="cell"></td>
+                      }
+                    </tr>
+                  }
+                </tbody>
+              </table>
+            </div>
+          }
+        }
+      }
+    </section>
+  }
+</article>

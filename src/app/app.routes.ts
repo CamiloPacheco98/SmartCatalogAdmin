@@ -12,6 +12,13 @@ export const routes: Routes = [
     loadChildren: () => import('./features/dashboard/dashboard.routes').then(m => m.dashboardRoutes)
   },
   {
+    path: 'privacy-policy',
+    loadComponent: () =>
+      import('./features/privacy-policy/privacy-policy.component').then(
+        m => m.PrivacyPolicyComponent
+      )
+  },
+  {
     path: '',
     redirectTo: '/auth',
     pathMatch: 'full'

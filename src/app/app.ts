@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { NavigationEnd, Router, RouterOutlet } from '@angular/router';
 import {
   TranslateService,
   TranslatePipe,
@@ -12,7 +12,15 @@ import {
   styleUrl: './app.css'
 })
 export class App {
-  constructor(translate: TranslateService) {
+  showFooter = true;
+
+  constructor(translate: TranslateService, router: Router) {
+    router.events.subscribe(event => {
+      if (event instanceof NavigationEnd) {
+        this.showFooter = !event.urlAfterRedirects.startsWith('/privacy-policy');
+      }
+    });
+
     const browserLang = navigator.language.split('-')[0];
     translate.addLangs(['en', 'es']);
     translate.setFallbackLang('es');

@@ -2,7 +2,9 @@
   <main class="main-content">
     <router-outlet />
   </main>
+  @if (showFooter) {
   <footer class="app-footer">
     <p>{{ 'app.footer.copyright' | translate }}</p>
   </footer>
+  }
 </div>
